@@ -1,0 +1,9 @@
+### Optimove Event Listener - OK
+POST http://localhost:8081/api/optimove/event-listener
+Content-Type: application/json
+
+{
+  "EventTypeID": 5,
+  "CampaignID": 12345,
+  "TimeStamp": "2026-02-06T10:30:00Z"
+}
